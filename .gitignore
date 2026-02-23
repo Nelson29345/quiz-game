@@ -1,0 +1,21 @@
+﻿# dependencies
+**/node_modules/
+
+# build outputs
+**/.next/
+
+# local env files
+**/.env.local
+**/.env
+
+# vercel
+.vercel/
+
+# logs
+*.log
+npm-debug.log*
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/
